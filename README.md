@@ -284,4 +284,5 @@ This project uses [UV](https://docs.astral.sh/uv/) for dependency management.
 
 ## ⚠️ Disclaimer
 
-This is not an officially supported Google product. Intended for demonstration purposes only.
+This is not an officially supported Google product. Intended for demonstration purposes only.       
+Minor documentation improvement for GSoC preparation
